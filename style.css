@@ -51,7 +51,7 @@ button {
 
 button:hover {
     cursor: pointer;
-    background-image: linear-gradient(to right, #701477, #db0448);
+    background-image: linear-gradient(to right, #480d4d, #b10139);
 }
 
 .alt {
