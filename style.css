@@ -20,7 +20,8 @@ body {
 }
 
 input {
-    border-width: 1px;
+    border: solid 1px black;
+    text-indent: 10px;
     border-color: white;
     height: 35px;
     width: 250px;
@@ -31,9 +32,12 @@ input {
     color: white;
 }
 
+input:focus {
+    outline-color: rgb(92, 92, 92);
+}
+
 ::placeholder {
     color: white;
-    padding-left: 10px;
 }
 
 button {
@@ -43,7 +47,11 @@ button {
     border-radius: 15px;
     border-width: 0;
     background-image: linear-gradient(to right, #320735, #AB0037);
+}
 
+button:hover {
+    cursor: pointer;
+    background-image: linear-gradient(to right, #701477, #db0448);
 }
 
 .alt {
@@ -60,4 +68,5 @@ button {
 
 .alt > a:hover {
     color: gray;
+    text-decoration: underline;
 }
